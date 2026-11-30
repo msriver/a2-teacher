@@ -69,6 +69,10 @@ npm start
 
 `DISCORD_GUILD_ID`를 넣으면 커맨드가 그 서버에 바로 나타나요. 비워두면 전역 등록이라 최대 1시간 걸릴 수 있어요.
 
+#### 오라클 클라우드 무료 VM에서 24시간 돌리기
+
+[docs/oracle-cloud.md](docs/oracle-cloud.md)에 VM 생성부터 systemd 자동 실행, 업데이트, 백업까지 정리해 뒀어요.
+
 #### Docker로 실행하기
 
 ```bash
@@ -102,3 +106,5 @@ npm test
 | `src/poll.js` | 후보 파싱, 투표·집계 로직 (디스코드 의존성 없음) |
 | `src/render.js` | 투표 메시지(임베드, 버튼) 만들기 |
 | `src/store.js` | JSON 파일 저장소 |
+| `deploy/` | systemd 서비스 파일, 업데이트 스크립트 |
+| `docs/oracle-cloud.md` | 오라클 클라우드 무료 VM 배포 가이드 |
