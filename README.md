@@ -71,7 +71,7 @@ npm start
 
 #### 오라클 클라우드 무료 VM에서 24시간 돌리기
 
-[docs/oracle-cloud.md](docs/oracle-cloud.md)에 VM 생성부터 systemd 자동 실행, 업데이트, 백업까지 정리해 뒀어요.
+VM 생성부터 자동 실행, 업데이트, 백업까지 정리한 배포 가이드는 별도 문서로 관리하고 있어요 (추후 GitHub Wiki로 옮길 예정). 저장소에는 그때 쓰는 `deploy/a2-teacher.service`(systemd)와 `deploy/update.sh`(업데이트 스크립트)가 들어 있어요.
 
 #### Docker로 실행하기
 
@@ -107,4 +107,3 @@ npm test
 | `src/render.js` | 투표 메시지(임베드, 버튼) 만들기 |
 | `src/store.js` | JSON 파일 저장소 |
 | `deploy/` | systemd 서비스 파일, 업데이트 스크립트 |
-| `docs/oracle-cloud.md` | 오라클 클라우드 무료 VM 배포 가이드 |
